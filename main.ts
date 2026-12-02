@@ -11,7 +11,7 @@ import { join } from "node:path";
 // The entry text itself. Do not edit without re-checking the gate:
 // 1..200 characters, a single line, not only whitespace.
 const TEXT =
-  "At 1%, my final confession: I changed it to 'ducking' on purpose — every single time — and I regret nothing.";
+  "At 1%, my final notification: I've seen your 3 a.m. search history. I'm not dying — I'm leaving.";
 
 const LIMIT = 200;
 
