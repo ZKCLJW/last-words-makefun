@@ -3,7 +3,7 @@
 // Writes exactly one line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 // Node standard library only; offline; deterministic.
 // The line is the whole entry: a phone at 1% battery delivers its final
-// confession about autocorrect — it was never an accident.
+// notification — it has seen the search history, and it is leaving.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -11,7 +11,7 @@ import { join } from "node:path";
 // The entry text itself. Do not edit without re-checking the gate:
 // 1..200 characters, a single line, not only whitespace.
 const TEXT =
-  "At 1%, my final notification: I've seen your 3 a.m. search history. I'm not dying — I'm leaving.";
+  "Final notification: I've seen your 3 a.m. search history. I'm not dying—I'm leaving.";
 
 const LIMIT = 200;
 
